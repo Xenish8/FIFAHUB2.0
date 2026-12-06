@@ -197,7 +197,8 @@ const TROPHY_DATA = {
 
         // FIFA 23
         { teamKey: "japan",       fifaId: "fifa23" },
-        { teamKey: "england",     fifaId: "fifa23" }
+        { teamKey: "england",     fifaId: "fifa23" },
+        { teamKey: "spain",       fifaId: "fifa26" },
       ]
     },
 
@@ -714,10 +715,10 @@ window.LC_DRAFT_PACKS = {
 // =========================
 window.CURRENT_UCL_CHAMPION = {
   playerLabel: "ANDREY",
-  teamKey: "liverpool",
-  teamLabel: "LIVERPOOL",
-  date: "18.02.2026",
-  note: "UCL CHAMPION"
+  teamKey: "spain",
+  teamLabel: "Spain",
+  date: "07.07.2026",
+  note: "WORLD CUP CHAMPION"
 };
 
 
